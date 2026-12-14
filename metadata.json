@@ -1,0 +1,6 @@
+{
+  "name": "منصة تنظيم التعليم — Edu Organize",
+  "description": "منصة تربوية متكاملة لإدارة الحصص والجداول، الطلبة، الحضور، الواجبات، التقييمات، التقويم، المهام، الإعلانات، الملفات والتقارير بلغات متعددة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
